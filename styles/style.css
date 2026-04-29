@@ -1,0 +1,45 @@
+
+.header-ind{
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav-list{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.nav-link{
+    color: #30c7ec;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-article{
+    background-color: #68839e;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #5335ff;
+}
+
+.footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    width: 100%;
+}
